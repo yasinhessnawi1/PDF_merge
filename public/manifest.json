@@ -1,0 +1,92 @@
+{
+  "name": "PDF Sammenslåer - Norsk PDF Merger",
+  "short_name": "PDF Merger",
+  "description": "Effektiv og sikker PDF sammenslåing med høy ytelse og minneoptimalisering",
+  "start_url": "/pdf-merger",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f2937",
+  "orientation": "portrait-primary",
+  "categories": ["productivity", "utilities"],
+  "lang": "nb-NO",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-wide.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "PDF Merger på desktop"
+    },
+    {
+      "src": "/screenshot-narrow.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "PDF Merger på mobil"
+    }
+  ],
+  "features": [
+    "High performance PDF processing",
+    "Memory optimization",
+    "Chunked file processing",
+    "Progress tracking",
+    "Norwegian language support"
+  ],
+  "shortcuts": [
+    {
+      "name": "Ny sammenslåing",
+      "short_name": "Ny",
+      "description": "Start en ny PDF sammenslåing",
+      "url": "/pdf-merger",
+      "icons": [
+        {
+          "src": "/icon-192x192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/pdf-merger",
+    "method": "GET",
+    "enctype": "multipart/form-data",
+    "params": {
+      "files": [
+        {
+          "name": "pdf",
+          "accept": ["application/pdf", ".pdf"]
+        }
+      ]
+    }
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+pdf",
+      "url": "/pdf-merger?pdf=%s"
+    }
+  ],
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  }
+}
