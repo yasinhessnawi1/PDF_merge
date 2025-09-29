@@ -155,7 +155,7 @@ export const SECURITY_UTILS = {
    * Check if a mime type is allowed
    */
   isAllowedMimeType: (mimeType: string): boolean => {
-    return SECURITY_CONFIG.ALLOWED_MIME_TYPES.includes(mimeType as any);
+    return (SECURITY_CONFIG.ALLOWED_MIME_TYPES as readonly string[]).includes(mimeType);
   },
 
   /**
@@ -163,7 +163,7 @@ export const SECURITY_UTILS = {
    */
   isAllowedExtension: (fileName: string): boolean => {
     const extension = fileName.toLowerCase().slice(fileName.lastIndexOf('.'));
-    return SECURITY_CONFIG.ALLOWED_FILE_EXTENSIONS.includes(extension as any);
+    return (SECURITY_CONFIG.ALLOWED_FILE_EXTENSIONS as readonly string[]).includes(extension);
   },
 
 } as const;

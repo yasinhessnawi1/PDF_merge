@@ -465,7 +465,7 @@ export async function fallbackMergePDFs(files: File[]): Promise<Uint8Array> {
 
       // Memory monitoring
       if (typeof window !== 'undefined' && 'performance' in window) {
-        const memory = (performance as any).memory;
+        const memory = (performance as unknown as { memory?: { usedJSHeapSize: number; totalJSHeapSize: number } }).memory;
         if (memory && memory.usedJSHeapSize > memory.totalJSHeapSize * 0.8) {
           console.warn(`High memory usage during fallback merge: ${Math.round(memory.usedJSHeapSize / 1024 / 1024)}MB`);
         }
